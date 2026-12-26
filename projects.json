@@ -255,6 +255,14 @@
       "description": "Native macOS menu bar dictation: tap a chord, speak, and the transcript is pasted in about a second."
     },
     {
+      "name": "Lanti",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/ifsheldon/lanti",
+      "image": "https://raw.githubusercontent.com/ifsheldon/lanti/lanti/apps/desktop/assets/icon/png/icon-256.png",
+      "description": "A reference manager and PDF reader built on Darkline, a lightweight Zotero alternative for macOS, Windows and Linux. Each library is a plain folder that Git can diff, with a matching `lanti` CLI for scripts and agents."
+    },
+    {
       "name": "Muninn",
       "category": "Apps",
       "subcategory": "Productivity",
